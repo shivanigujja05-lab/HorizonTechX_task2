@@ -1,0 +1,9 @@
+Stock Portfolio Summary
+-----------------------
+AAPL: 10 shares @ $180 each
+TSLA: 3 shares @ $250 each
+GOOG: 6 shares @ $2800 each
+MSFT: 8 shares @ $320 each
+AMZN: 4 shares @ $140 each
+
+Total Investment Value: $22470
